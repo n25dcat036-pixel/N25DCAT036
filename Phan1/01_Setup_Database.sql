@@ -1,11 +1,3 @@
-﻿-- MEAT & MEET | Phiên bản 2 file SQL | File 1/2
--- Tạo CSDL, bảng, dữ liệu mẫu, trigger, thủ tục và VIEW.
--- Thứ tự: 01_Setup_Database.sql -> 02_Queries.sql
--- File này xóa và tạo lại MeatAndMeet_DB; dữ liệu hiện có sẽ mất.
--- Chỉ chọn MỘT phiên bản. Mở mỗi file trong SSMS rồi nhấn F5.
-
--- 01 | Khởi tạo lại cơ sở dữ liệu.
--- Xóa và tạo lại MeatAndMeet_DB; dữ liệu hiện có trong CSDL này sẽ mất.
 
 USE master;
 GO
