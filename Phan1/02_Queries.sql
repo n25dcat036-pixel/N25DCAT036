@@ -1,12 +1,4 @@
-﻿-- MEAT & MEET | Phiên bản 2 file SQL | File 2/2
--- Đủ 15 truy vấn theo ba mức độ.
--- Thứ tự: 01_Setup_Database.sql -> 02_Queries.sql
--- Chạy sau các file có số thứ tự nhỏ hơn trong cùng phiên bản.
--- Chỉ chọn MỘT phiên bản. Mở mỗi file trong SSMS rồi nhấn F5.
-
--- 07 | Truy vấn cơ bản: câu 01 đến 05.
-
-USE [MeatAndMeet_DB];
+﻿USE [MeatAndMeet_DB];
 GO
 SET NOCOUNT ON;
 GO
